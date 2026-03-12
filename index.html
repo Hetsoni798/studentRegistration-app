@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Student Course Registration</h1>
+
+  <!-- REGISTER FORM -->
+  <div class="box">
+    <h2>Register</h2>
+    <input type="text" id="regName" placeholder="Full Name">
+    <input type="email" id="regEmail" placeholder="Email">
+    <input type="password" id="regPassword" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p id="regMsg"></p>
+  </div>
+
+  <!-- LOGIN FORM -->
+  <div class="box">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="loginMsg"></p>
+  </div>
+
+  <!-- COURSES TABLE -->
+  <div class="box" id="courseSection" style="display:none">
+    <h2>Available Courses</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Description</th>
+          <th>Seats</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="courseTable"></tbody>
+    </table>
+  </div>
+
+  <!-- MY ENROLLMENTS -->
+  <div class="box" id="enrollSection" style="display:none">
+    <h2>My Enrolled Courses</h2>
+    <ul id="myCourselist"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
